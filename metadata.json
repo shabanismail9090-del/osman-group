@@ -1,0 +1,5 @@
+{
+  "name": "Osman Group Delivery Tracker",
+  "description": "A professional web application to manage and track weekly pipe delivery schedules for Osman Group. It features a data entry form, PDF export functionality, and a dynamic dashboard to visualize daily and weekly delivery totals.",
+  "requestFramePermissions": []
+}
